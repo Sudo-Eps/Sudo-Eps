@@ -15,7 +15,7 @@ Hello! I'm **Eps**, a simple coder and an **IT student** who wants to learn, gro
 ### Currently
 - 📚 Learning programming basics
 - 🤖 Exploring Artificial Intelligence
-- 🔍 Discovering new tech
+- 🔍 Discovering New Tech
 
 ### Let's Connect
 - GitHub: [@Sudo-Eps](https://github.com/Sudo-Eps)
